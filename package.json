@@ -1,5 +1,5 @@
 {
-  "name": "@probelabs/docs-mcp",
+  "name": "@iflow-mcp/buger-docs-mcp",
   "version": "0.1.0",
   "description": "Using probe MCP for documentation search",
   "type": "module",
